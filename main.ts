@@ -1,1 +1,1 @@
-line = require('fs').readdirSync('/input')[0], require('fs').writeFileSync('/output/' + line.slice(0, -2) + 'out', require('fs').readFileSync('/input/' + line, 'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g, line => line.length + line.slice(0, 1)))
+line=require('fs').readdirSync('/input')[0], require('fs').writeFileSync('/output/' + line.slice(0, -2) + 'out', require('fs').readFileSync('/input/' + line, 'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g, line=>line.length + line.slice(0, 1)))
