@@ -1,2 +1,1 @@
-f=require('fs');f.writeFileSync('/output/'+(p=f.globSync('/input/*')[0]).slice(7,-2)+'out',(''+f.readFileSync(p))
-.replace(/\d+\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
+line = require('fs').readdirSync('/input')[0], require('fs').writeFileSync('/output/' + line.slice(0, -2) + 'out', require('fs').readFileSync('/input/' + line, 'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g, line => line.length + line.slice(0, 1)))
